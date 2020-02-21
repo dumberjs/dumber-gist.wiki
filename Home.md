@@ -5,7 +5,6 @@ An online IDE to write JS SPA prototypes in your own GitHub gists. It runs on [D
 ## What's the differences from other online IDEs
 
 1. Free forever.
-2. Not many features, but ultimately simple.
 2. Written in Aurelia.
   * will migrate to Aurelia 2 when it's ready.
 3. Bundler runs purely in browser.
