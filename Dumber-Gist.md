@@ -1,5 +1,3 @@
-# Dumber Gist
-
 An online IDE to write JS SPA prototypes in your own GitHub gists. It runs on [Dumber bundler](https://dumber.js.org).
 
 ## What's the differences from other online IDEs
