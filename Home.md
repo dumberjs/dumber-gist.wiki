@@ -34,9 +34,9 @@ It supports all the JS syntax that those frameworks want. Dumber Gist is designe
 
 ## CSS syntax
 
-Dumber Gist supports less/sass/scss and native css. It doesn't support Stylus syntax yet, because a small trouble (how to import sibiling file) to run stylus compiler inside browser.
+Dumber Gist supports less/sass/scss and native css. It doesn't support Stylus syntax yet, because a small trouble (how to import sibiling file) on running stylus compiler inside browser.
 
-You can even mix the support CSS file formats in one project.
+You can even mix the supported CSS files in one project.
 
 ## Bundler config
 
