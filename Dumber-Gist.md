@@ -8,7 +8,7 @@ An online IDE to write JS SPA prototypes in your own GitHub gists. It runs on [D
   * will migrate to Aurelia 2 when it's ready.
 3. Bundler runs purely in browser.
   * two tiny backends, one for GitHub OAuth, another for sharing traced cache globally.
-  * only traced results of npm packages are cached remotely.
+  * only traced results of npm packages are cached remotely, not your code.
 4. Save your project in your own GitHub Gists.
 
 ## Supported JS Frameworks
