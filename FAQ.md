@@ -4,7 +4,7 @@ Vue's SFC compiler runs in Nodejs environment, I have not figured out how to run
 
 ### Why Angular and Ember are not supported?
 
-Their toolchain runs in Nodejs environment, I have not figured out how to run them inside the browser.
+Their toolchains run in Nodejs environment, I have not figured out how to run them inside the browser.
 
 ### Why Dumber Gist feels even faster than a local dumber project?
 
