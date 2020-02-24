@@ -8,7 +8,7 @@ Their toolchains run in Nodejs environment, I have not figured out how to run th
 
 ### Why Dumber Gist feels even faster than a local dumber project?
 
-Dumber Gist does not write the bundle file to disk, it instead creates a virtual file in memory of a [Service Worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers) in browser. The service worker not only avoided disk IO, but also avoided the latency between the browser and the backend dev server.
+Dumber Gist does not write the bundle file to disk, it instead creates a virtual file in the memory of a [Service Worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers) in browser. The service worker not only avoided disk IO, but also avoided the latency between the browser and the backend dev server.
 
 Furthermore, because Dumber Gist doesn't allow user to change dumber bundler config, it can do very aggressive caching. In contrast, when you run dumber in Nodejs, the bundler is much more conservative on caching, as you could change bundler config which alters the tracing result.
 
