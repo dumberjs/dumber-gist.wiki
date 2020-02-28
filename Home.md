@@ -66,4 +66,5 @@ The `package.json` file helps Dumber Gist to pick correct toolchain. For example
 
 If you use some other generic JS lib, for example `lodash`, you don't have to add it explicitly to package.json. Dumber Gist will just get `latest` npm version for `lodash`.
 
-However you can explicitly add a dependency to `package.json` if you want to target a version which is not `latest` npm release, for example, to test a pre-release.
+However you can explicitly add a dependency to `package.json` if you want to target a version which is not `latest` npm release, for example, to test a pre-release. And that's how we test Aurelia 2's dev nightly releases `"aurelia": "dev"`.
+
