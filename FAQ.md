@@ -14,7 +14,7 @@ Furthermore, because Dumber Gist doesn't allow user to change dumber bundler con
 
 ### Why iframed Dumber Gist runs slower in Safari than other browsers?
 
-Safari prevents cross-origin iframe from accessing indexedDB (where Dumber Gist saves local cache). When inside a Safari iframe, Dumber Gist runs purely from remote cache, those remote fetches slow down the bundling. This effect is more obvious on those frameworks (Aurelia, and Aurelia 2 dev) which is distributed as a group of modules/files (they are not an issue for a local project as SSD is fast).
+Safari prevents cross-origin iframe from accessing indexedDB (where Dumber Gist saves local cache). When inside a Safari iframe, Dumber Gist runs purely from remote cache, those remote fetches slow down the bundling. This effect is more obvious on those frameworks (Aurelia, and Aurelia 2 dev) which is distributed as a group of packages/files (they are not an issue for a local project as SSD is fast).
 
-> Aurelia 2 will update distribution to one file per module before the production release.
+> Aurelia 2 will update distribution to one dist file per npm package before the production release.
 
