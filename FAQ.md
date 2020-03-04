@@ -18,4 +18,4 @@ Safari prevents cross-origin iframe from accessing indexedDB (where Dumber Gist 
 
 > Aurelia 2 will update distribution to one dist file per npm package before the production release.
 
-> You can turn on Safari menu `Develop` -> `Disable Cross-Origin restrictions` to lift the restriction. But it is not recommended to permanently disable this Safari protection.
+> You can turn on Safari menu `Develop` -> `Disable Cross-Origin Restrictions` to lift off the restriction. But it is not recommended to permanently disable this Safari protection.
