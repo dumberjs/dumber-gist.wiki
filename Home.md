@@ -16,6 +16,7 @@ An online IDE to write JS SPA prototypes in your own GitHub gists. It runs on [D
 
 * [Aurela](https://aurelia.io)
 * [Aurelia 2 (dev)](https://docs.aurelia.io)
+* [Backbone](https://backbonejs.org)
 * [Inferno](https://infernojs.org)
 * [Preact](https://preactjs.com) (css-modules is not turned on)
 * [React](https://reactjs.org)
@@ -37,6 +38,16 @@ It supports all the JS syntax that those frameworks want. Dumber Gist is designe
 Dumber Gist supports less/sass/scss and native css. It doesn't support Stylus syntax yet, because a small trouble (how to import sibling file) on running stylus compiler inside browser.
 
 You can even mix the supported CSS files in one project.
+
+## Unit tests
+
+For all the supported frameworks listed above, user can optionally write unit tests in following test runners:
+
+* [Jasmine](https://jasmine.github.io)
+* [Mocha](https://mochajs.org)
+* [Tape](https://github.com/substack/tape)
+
+All tests run in browser environment, not Nodejs environment, obviously.
 
 ## Bundler config
 
