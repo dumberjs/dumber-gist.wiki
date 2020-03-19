@@ -1,3 +1,11 @@
+### Why binary files (like images) are not supported?
+
+Because GitHub gists can only store text files.
+
+It's possible to design another IDE production to manage user account and files directly, similar to Codesandbox. But I have no plan to do that yet.
+
+Regardless of the other future product, dumber-gist will be free forever. It's very cheap to host dumber-gist, thank DigitalOcean and CloudFlare.
+
 ### Why Vue SFC (`.vue` file) is not supported?
 
 Vue's SFC compiler runs in Nodejs environment, I have not figured out how to run it inside the browser.
@@ -5,6 +13,10 @@ Vue's SFC compiler runs in Nodejs environment, I have not figured out how to run
 ### Why Angular and Ember are not supported?
 
 Their toolchains run in Nodejs environment, I have not figured out how to run them inside the browser.
+
+### Why Stylus is not supported?
+
+Stylus uses tons of Nodejs `fs` APIs, it assumes Nodejs environment. It's hard for me to run it inside browser if Stylus didn't redesign the whole thing.
 
 ### Why Dumber Gist feels even faster than a local dumber project?
 
