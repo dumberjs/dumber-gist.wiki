@@ -31,3 +31,7 @@ Safari prevents cross-origin iframe from accessing indexedDB (where Dumber Gist 
 > Aurelia 2 will update distribution to one dist file per npm package before the production release.
 
 > You can turn on Safari menu `Develop` -> `Disable Cross-Origin Restrictions` to lift off the restriction. But it is not recommended to permanently disable this Safari protection.
+
+### Firefox shows Error: Service Worker is not supported in this browser
+
+Service Worker is not available in Firefox private window. Try to run dumber-gist in a normal Firefox window.
