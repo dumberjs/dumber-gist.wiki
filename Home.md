@@ -21,17 +21,14 @@ An online IDE to write JS SPA prototypes in your own GitHub gists. It runs on [D
 * [Preact](https://preactjs.com) (css-modules is not turned on)
 * [React](https://reactjs.org)
 * [Svelte](https://svelte.dev)
-* [Vue 2](https://vuejs.org) (SFC `.vue` file is not supported.)
 
-There are two popular frameworks missing from this list: [Angular](https://angular.io) and [Ember](https://emberjs.com). Because their toolchain are designed to run in Nodejs environment, it needs more study on how to bring the toolchain up in browser environment. The same reason applies to unsupported Vue 2 SFA `.vue` file format.
+There are two popular frameworks missing from this list: [Angular](https://angular.io) and [Vue](https://vuejs.org). Because their toolchain are designed to run in Nodejs environment, it needs more study on how to bring the toolchain up in browser environment.
 
 Some JS frameworks need no special toolchain, like [Backbone](https://backbonejs.org). You can just start with a skeleton with "None" framework, and start writing Backbone app. You don't even need to add backbone to `package.json` (see [below](#packagejson) for more details). 
 
 ## JS syntax
 
 It supports all the JS syntax that those frameworks want. Dumber Gist is designed to run on latest ever-green browsers. Your app is transpiled to ES2017 to take the advantage of latest browsers.
-
-> Dumber Gist supports legacy JS decorator syntax, **not the latest decorator proposal syntax**. Because practically all frameworks are still using legacy decorator syntax.
 
 ## CSS syntax
 
@@ -45,7 +42,7 @@ For all the supported frameworks listed above, user can optionally write unit te
 
 * [Jasmine](https://jasmine.github.io)
 * [Mocha](https://mochajs.org)
-* [Tape](https://github.com/substack/tape)
+* [Zora](https://github.com/lorenzofox3/zora)
 
 All tests run in browser environment, not Nodejs environment, obviously.
 
